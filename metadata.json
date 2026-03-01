@@ -1,0 +1,5 @@
+{
+  "name": "RecoverE - Government Document Recovery Helper",
+  "description": "A guide to help users recover lost government documents like Aadhaar, PAN, and Driving License with AI assistance.",
+  "requestFramePermissions": ["geolocation"]
+}
